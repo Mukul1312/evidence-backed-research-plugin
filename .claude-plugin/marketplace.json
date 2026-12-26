@@ -1,0 +1,14 @@
+{
+  "name": "evidence-backed-research",
+  "owner": {
+    "name": "Mukul1312"
+  },
+  "description": "The evidence-backed-research skill, released versions only",
+  "plugins": [
+    {
+      "name": "evidence-backed-research",
+      "source": "./plugin",
+      "description": "Research that makes a decision traceable to the papers, documentation and code actually read, with a source ledger and a link audit"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evidence-backed Research"
+  short_description: "Full-source research with an auditable evidence trail"
+  default_prompt: "Use $evidence-backed-research to investigate this project question using complete sources, implementation evidence, and a transparent link audit."

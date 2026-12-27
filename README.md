@@ -14,7 +14,7 @@ Chat on claude.ai and the desktop app, Cowork, Claude Code cloud sessions, and C
 
 1. On claude.ai, open **Customize → Plugins** (or **Plugins** in the sidebar).
 2. Select **Add → Add marketplace** and enter `Mukul1312/evidence-backed-research-plugin`.
-3. If asked, connect your GitHub account. You need to have accepted the invitation to this repository.
+3. If asked, connect your GitHub account.
 4. Find **evidence-backed-research** in the list and select **Add**.
 5. In Claude Code on your computer, start a new session (or run `/reload-plugins`).
 
@@ -56,4 +56,8 @@ The skill works best with Exa (search) and Firecrawl (reading pages and PDFs) co
 
 ## Changes
 
-Please don't push to this repository: each release here is generated from the maintainer's own copy, and a direct change is overwritten by the next one. Open an issue to report a problem or suggest a change.
+Each release here is generated from the maintainer's own copy, so pull requests and direct changes are overwritten by the next one. Open an issue to report a problem or suggest a change.
+
+## License
+
+MIT. See `LICENSE`.
